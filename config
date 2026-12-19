@@ -1,0 +1,76 @@
+# Theme
+theme = Catppuccin Mocha
+# Softer text than the theme's own (~9:1 contrast instead of ~11:1), matching
+# nvim's override. Change it with the theme:
+#   Kanagawa Wave #c6c2a9 · Kanagawa Dragon #b5b9b5 · Catppuccin Mocha #b8c0dc
+foreground = #b8c0dc
+
+# Icon
+macos-icon = retro
+
+# Font
+font-feature = -liga
+font-size = 24
+
+# Berkeley Mono Variable: axes wght 400..700 and slnt -16..0. Its lightest
+# weight (400) has the same stroke as MonoLisa Light (stem 76 vs 74 per 1000
+# em), so regular stays at 400. Bold at 600 mirrors MonoLisa's SemiBold bold.
+# Nerd Font icons come from Ghostty's built-in symbols, so no patched font.
+font-family = Berkeley Mono Variable
+font-variation = wght=400
+font-variation-bold = wght=600
+font-variation-italic = wght=400
+font-variation-italic = slnt=-16
+font-variation-bold-italic = wght=600
+font-variation-bold-italic = slnt=-16
+
+# MonoLisa (previous font): uncomment these and comment out the Berkeley block.
+# font-family = MonoLisa2026 Nerd Font
+# font-style = Light Regular
+# font-style-bold = SemiBold Regular
+# font-style-italic = Light Italic
+# font-style-bold-italic = SemiBold Italic
+# font-thicken = true   # optional: heavier strokes; would fight your Light weight, so off for now
+
+# Cursor colours (the palette comes from the theme above)
+cursor-color = linen
+cursor-invert-fg-bg = true
+
+bold-is-bright = true
+
+# Keep text readable on any background (WCAG ratio, 1 = off). Fixes light text
+# on Claude Code's selection under its ANSI theme; anything already at
+# 1.5:1 or better is left alone.
+minimum-contrast = 1.5
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor,ssh-terminfo,ssh-env
+
+# Mouse
+mouse-hide-while-typing = true
+
+# Clipboard
+clipboard-read = allow
+clipboard-write = allow
+copy-on-select = clipboard
+
+# Window
+macos-titlebar-style = hidden
+background-opacity = 1.0
+window-width = 100
+window-height = 85
+window-padding-x = 0
+window-padding-y = 0
+confirm-close-surface = false
+resize-overlay = never
+
+# Keybinding
+macos-option-as-alt = true
+
+# Scrollback
+scrollback-limit-lines = 10000
+
+# Working directory
+working-directory = /Users/hangyuanliu/Documents/
