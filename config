@@ -1,10 +1,10 @@
 # Theme
-theme = Nightfox
+theme = Duskfox
 # Softer text than the theme's own (~9:1 contrast instead of ~11:1), matching
 # nvim's override. Change it with the theme:
 #   Kanagawa Wave #c6c2a9 · Kanagawa Dragon #b5b9b5 · Catppuccin Mocha #b8c0dc
-#   Nightfox #c2c4c5
-foreground = #c2c4c5
+#   Nightfox #c2c4c5 · Duskfox #c5c1ea
+foreground = #c5c1ea
 
 # Icon
 macos-icon = retro
